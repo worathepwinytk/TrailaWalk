@@ -1,0 +1,461 @@
+/* ==========================================================
+   NAVBAR
+   TrailScape
+========================================================== */
+
+/* -----------------------------
+   Header
+------------------------------*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:var(--z-navbar);
+
+    transition:.35s ease;
+
+}
+
+/* Added by JS when scrolling */
+
+header.scrolled{
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(16px);
+
+    -webkit-backdrop-filter:blur(16px);
+
+    border-bottom:1px solid rgba(0,0,0,.06);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.06);
+
+}
+
+body.dark header.scrolled{
+
+    background:rgba(17,24,39,.82);
+
+    border-color:rgba(255,255,255,.08);
+
+}
+
+/* -----------------------------
+   Navbar
+------------------------------*/
+
+.navbar{
+
+    height:82px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+/* -----------------------------
+   Logo
+------------------------------*/
+
+.logo{
+
+    font-family:var(--font-heading);
+
+    font-size:1.8rem;
+
+    font-weight:700;
+
+    color:white;
+
+    letter-spacing:.5px;
+
+    transition:.3s;
+
+}
+
+header.scrolled .logo{
+
+    color:var(--primary);
+
+}
+
+.logo:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* -----------------------------
+   Navigation
+------------------------------*/
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:36px;
+
+}
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+.nav-links a{
+
+    position:relative;
+
+    font-weight:600;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+/* Dark text after scrolling */
+
+header.scrolled .nav-links a{
+
+    color:var(--text);
+
+}
+
+body.dark header.scrolled .nav-links a{
+
+    color:white;
+
+}
+
+/* -----------------------------
+   Animated Underline
+------------------------------*/
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    border-radius:20px;
+
+    background:var(--secondary);
+
+    transition:.35s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--secondary);
+
+}
+
+/* -----------------------------
+   Right Side
+------------------------------*/
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+}
+
+/* -----------------------------
+   Search Button
+------------------------------*/
+
+.search-btn{
+
+    width:44px;
+
+    height:44px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    backdrop-filter:blur(8px);
+
+    transition:.3s;
+
+}
+
+header.scrolled .search-btn{
+
+    background:#f2f2f2;
+
+    color:var(--text);
+
+}
+
+.search-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}
+
+/* -----------------------------
+   Mobile Menu Button
+------------------------------*/
+
+.menu-btn{
+
+    display:none;
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:50%;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    backdrop-filter:blur(8px);
+
+    transition:.3s;
+
+}
+
+header.scrolled .menu-btn{
+
+    background:#f2f2f2;
+
+    color:var(--text);
+
+}
+
+.menu-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* -----------------------------
+   CTA Button
+------------------------------*/
+
+.nav-cta{
+
+    padding:12px 22px;
+
+    border-radius:999px;
+
+    background:var(--button-gradient);
+
+    color:white;
+
+    font-weight:600;
+
+    box-shadow:var(--shadow-md);
+
+    transition:.35s;
+
+}
+
+.nav-cta:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* -----------------------------
+   Mobile Navigation
+------------------------------*/
+
+@media(max-width:992px){
+
+    .menu-btn{
+
+        display:flex;
+
+    }
+
+    .nav-links{
+
+        position:fixed;
+
+        top:82px;
+
+        right:-100%;
+
+        width:320px;
+
+        height:calc(100vh - 82px);
+
+        background:white;
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        align-items:flex-start;
+
+        padding:40px;
+
+        gap:24px;
+
+        box-shadow:-10px 0 30px rgba(0,0,0,.08);
+
+        transition:.4s;
+
+    }
+
+    body.dark .nav-links{
+
+        background:#1f2937;
+
+    }
+
+    .nav-links.active{
+
+        right:0;
+
+    }
+
+    .nav-links a{
+
+        color:var(--text);
+
+        font-size:1.05rem;
+
+    }
+
+    body.dark .nav-links a{
+
+        color:white;
+
+    }
+
+}
+
+/* -----------------------------
+   Small Phones
+------------------------------*/
+
+@media(max-width:576px){
+
+    .logo{
+
+        font-size:1.5rem;
+
+    }
+
+    .nav-links{
+
+        width:100%;
+
+    }
+
+}
+
+/* -----------------------------
+   Hover Glow
+------------------------------*/
+
+.nav-links a:hover{
+
+    text-shadow:
+
+        0 0 18px rgba(197,157,95,.35);
+
+}
+
+/* -----------------------------
+   Active Link
+------------------------------*/
+
+.nav-links a.active{
+
+    color:var(--secondary);
+
+}
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/* -----------------------------
+   Entrance Animation
+------------------------------*/
+
+header{
+
+    animation:navbarFade .8s ease;
+
+}
+
+@keyframes navbarFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}

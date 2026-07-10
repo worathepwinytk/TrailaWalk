@@ -1,0 +1,551 @@
+/* ==========================================================
+   HERO
+   TrailScape
+========================================================== */
+
+.hero{
+
+    position:relative;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.35),
+            rgba(0,0,0,.45)
+        ),
+        url("../images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+/* ==========================
+   Dark Overlay
+========================== */
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        radial-gradient(
+            circle at top right,
+            rgba(31,111,80,.25),
+            transparent 45%
+        ),
+
+        radial-gradient(
+            circle at bottom left,
+            rgba(197,157,95,.18),
+            transparent 35%
+        );
+
+    pointer-events:none;
+
+}
+
+/* ==========================
+   Content
+========================== */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:760px;
+
+    color:white;
+
+}
+
+/* ==========================
+   Tag
+========================== */
+
+.hero-tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:10px 18px;
+
+    margin-bottom:24px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+    -webkit-backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    font-size:.85rem;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+}
+
+/* ==========================
+   Main Heading
+========================== */
+
+.hero h1{
+
+    color:white;
+
+    font-size:clamp(3rem,7vw,5.8rem);
+
+    line-height:1.05;
+
+    margin-bottom:24px;
+
+    text-shadow:
+
+        0 10px 30px rgba(0,0,0,.35);
+
+}
+
+/* ==========================
+   Description
+========================== */
+
+.hero p{
+
+    max-width:620px;
+
+    color:rgba(255,255,255,.92);
+
+    font-size:1.15rem;
+
+    line-height:1.9;
+
+    margin-bottom:42px;
+
+}
+
+/* ==========================
+   Search Box
+========================== */
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:white;
+
+    border-radius:999px;
+
+    padding:8px;
+
+    max-width:720px;
+
+    box-shadow:
+
+        0 25px 60px rgba(0,0,0,.25);
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    border:none;
+
+    background:transparent;
+
+    padding:0 26px;
+
+    font-size:1rem;
+
+    height:60px;
+
+}
+
+.search-box input::placeholder{
+
+    color:#9ca3af;
+
+}
+
+.search-box button{
+
+    height:56px;
+
+    padding:0 32px;
+
+    border-radius:999px;
+
+    background:var(--button-gradient);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ==========================
+   Popular Searches
+========================== */
+
+.hero-tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    margin-top:34px;
+
+}
+
+.hero-tags a{
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(8px);
+
+    color:white;
+
+    transition:.3s;
+
+    border:1px solid rgba(255,255,255,.18);
+
+}
+
+.hero-tags a:hover{
+
+    background:white;
+
+    color:var(--primary);
+
+}
+
+/* ==========================
+   Scroll Down
+========================== */
+
+.scroll-indicator{
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:40px;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:white;
+
+    font-size:.85rem;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.scroll-indicator span{
+
+    width:2px;
+
+    height:42px;
+
+    background:white;
+
+    animation:scrollLine 1.6s infinite;
+
+}
+
+@keyframes scrollLine{
+
+    0%{
+
+        transform:scaleY(0);
+
+        transform-origin:top;
+
+    }
+
+    50%{
+
+        transform:scaleY(1);
+
+        transform-origin:top;
+
+    }
+
+    51%{
+
+        transform-origin:bottom;
+
+    }
+
+    100%{
+
+        transform:scaleY(0);
+
+        transform-origin:bottom;
+
+    }
+
+}
+
+/* ==========================
+   Floating Stats
+========================== */
+
+.hero-stats{
+
+    display:flex;
+
+    gap:24px;
+
+    margin-top:56px;
+
+}
+
+.stat-card{
+
+    background:rgba(255,255,255,.14);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:18px;
+
+    padding:18px 26px;
+
+    color:white;
+
+    min-width:130px;
+
+}
+
+.stat-card h3{
+
+    font-family:var(--font-body);
+
+    color:white;
+
+    font-size:2rem;
+
+    margin-bottom:6px;
+
+}
+
+.stat-card p{
+
+    margin:0;
+
+    font-size:.9rem;
+
+    color:rgba(255,255,255,.85);
+
+}
+
+/* ==========================
+   Hero Image Decoration
+========================== */
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:-120px;
+
+    bottom:-120px;
+
+    width:380px;
+
+    height:380px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.06);
+
+    filter:blur(30px);
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px){
+
+    .hero{
+
+        min-height:90vh;
+
+    }
+
+    .hero-content{
+
+        text-align:center;
+
+        margin:auto;
+
+    }
+
+    .hero p{
+
+        margin-inline:auto;
+
+    }
+
+    .search-box{
+
+        flex-direction:column;
+
+        border-radius:24px;
+
+        padding:18px;
+
+    }
+
+    .search-box input{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .search-box button{
+
+        width:100%;
+
+        margin-top:14px;
+
+    }
+
+    .hero-tags{
+
+        justify-content:center;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+
+        padding-top:100px;
+
+    }
+
+    .hero h1{
+
+        font-size:3rem;
+
+    }
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+    .scroll-indicator{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero{
+
+        min-height:100vh;
+
+    }
+
+    .hero-tag{
+
+        font-size:.75rem;
+
+    }
+
+    .hero h1{
+
+        font-size:2.5rem;
+
+    }
+
+    .hero-stats{
+
+        gap:14px;
+
+    }
+
+    .stat-card{
+
+        width:100%;
+
+    }
+
+}

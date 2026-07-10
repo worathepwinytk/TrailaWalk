@@ -1,0 +1,288 @@
+/* ==========================================================
+   NEWSLETTER
+   TrailScape
+========================================================== */
+
+.newsletter{
+
+    padding:120px 0;
+
+}
+
+.newsletter-box{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:70px;
+
+    border-radius:32px;
+
+    background:linear-gradient(
+        135deg,
+        #1F6F50,
+        #2F8F68
+    );
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:var(--shadow-xl);
+
+}
+
+/* ==========================
+   Decorative Background
+========================== */
+
+.newsletter-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    top:-140px;
+
+    right:-100px;
+
+}
+
+.newsletter-box::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    bottom:-100px;
+
+    left:-80px;
+
+}
+
+/* ==========================
+   Heading
+========================== */
+
+.newsletter h2{
+
+    color:white;
+
+    font-size:2.8rem;
+
+    margin-bottom:18px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================
+   Description
+========================== */
+
+.newsletter p{
+
+    color:rgba(255,255,255,.9);
+
+    max-width:620px;
+
+    margin:0 auto 40px;
+
+    line-height:1.8;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================
+   Form
+========================== */
+
+.newsletter form{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:14px;
+
+    max-width:760px;
+
+    margin:auto;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================
+   Email
+========================== */
+
+.newsletter input{
+
+    flex:1;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:999px;
+
+    padding:0 28px;
+
+    font-size:1rem;
+
+    background:white;
+
+}
+
+/* ==========================
+   Button
+========================== */
+
+.newsletter button{
+
+    height:60px;
+
+    padding:0 34px;
+
+    border:none;
+
+    border-radius:999px;
+
+    background:#111827;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    white-space:nowrap;
+
+}
+
+.newsletter button:hover{
+
+    transform:translateY(-3px);
+
+    background:black;
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ==========================
+   Trust Text
+========================== */
+
+.newsletter-note{
+
+    margin-top:28px;
+
+    color:rgba(255,255,255,.85);
+
+    font-size:.95rem;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.newsletter-note i{
+
+    margin-right:8px;
+
+}
+
+/* ==========================
+   Floating Icons
+========================== */
+
+.newsletter-icon{
+
+    position:absolute;
+
+    color:rgba(255,255,255,.08);
+
+    font-size:5rem;
+
+    z-index:1;
+
+}
+
+.newsletter-icon.left{
+
+    left:40px;
+
+    bottom:40px;
+
+}
+
+.newsletter-icon.right{
+
+    right:40px;
+
+    top:40px;
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+    .newsletter-box{
+
+        padding:50px 30px;
+
+    }
+
+    .newsletter h2{
+
+        font-size:2rem;
+
+    }
+
+    .newsletter form{
+
+        flex-direction:column;
+
+    }
+
+    .newsletter input,
+
+    .newsletter button{
+
+        width:100%;
+
+    }
+
+}

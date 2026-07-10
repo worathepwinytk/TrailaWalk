@@ -1,0 +1,15 @@
+/* ===========================================================
+   TrailScape
+   Main Stylesheet
+   =========================================================== */
+
+@import url("css/variables.css");
+@import url("css/base.css");
+@import url("css/navbar.css");
+@import url("css/hero.css");
+@import url("css/cards.css");
+@import url("css/destinations.css");
+@import url("css/newsletter.css");
+@import url("css/footer.css");
+@import url("css/responsive.css");
+@import url("css/animations.css");
